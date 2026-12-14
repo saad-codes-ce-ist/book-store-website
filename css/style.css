@@ -1,1 +1,93 @@
-/* Book Store Website - main stylesheet */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #faf3e6;
+    color: #333333;
+}
+
+header {
+    background-color: #6b3f22;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: #8a5a33;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.content {
+    width: 80%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #d9c7a7;
+}
+
+.main-image {
+    width: 100%;
+}
+
+h2 {
+    color: #6b3f22;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #b08d57;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #6b3f22;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f3e8d3;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #b08d57;
+}
+
+input[type=submit] {
+    background-color: #6b3f22;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #6b3f22;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
