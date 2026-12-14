@@ -6,7 +6,8 @@ A multi-page book store website built with HTML, CSS and JavaScript for the ICT 
 - Order form page
 - About page
 ## Group Members
-- Group Leader: Muhammad Saad Raza
-- (other members to be added)
+- Group Leader: Muhammad Saad Raza (@saad-codes-ce-ist)
+- Ayesha Kanwal (@Ayeshay027)
+- Maryam Liaquat (@maryamliaquat2006-cyber)
 ## Live Website
 Coming soon (GitHub Pages)
