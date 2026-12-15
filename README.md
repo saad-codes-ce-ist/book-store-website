@@ -10,4 +10,4 @@ A multi-page book store website built with HTML, CSS and JavaScript for the ICT 
 - Ayesha Kanwal (@Ayeshay027)
 - Maryam Liaquat (@maryamliaquat2006-cyber)
 ## Live Website
-Coming soon (GitHub Pages)
+https://saad-codes-ce-ist.github.io/book-store-website/
