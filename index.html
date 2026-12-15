@@ -3,84 +3,180 @@
 <head>
 <title>City Book Store - Home</title>
 <link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header>
-<h1>City Book Store</h1>
-<p>Books for every reader</p>
-</header>
-
-<nav>
+<nav class="navbar">
+<a class="logo" href="index.html">📚 City Book Store</a>
+<div class="nav-links">
 <a href="index.html">Home</a>
 <a href="pages/books.html">Books</a>
 <a href="pages/novels.html">Novels</a>
 <a href="pages/order.html">Order</a>
 <a href="pages/about.html">About</a>
+</div>
 </nav>
 
-<div class="hero">
-<h2>Welcome to City Book Store</h2>
-<p>Your one stop shop for novels, textbooks and self help books at the best prices in town.</p>
-<img src="images/bookstore.png" alt="City Book Store" width="700">
-<br><br>
-<a class="button" href="pages/books.html">Browse Our Books</a>
+<div class="hero hero-home">
+<h1>Welcome to City Book Store</h1>
+<p>Novels, textbooks and self help books — best prices in town, delivered to your door.</p>
+<a class="btn" href="pages/books.html">Browse Our Books</a>
+<a class="btn btn-outline" href="pages/order.html">Order a Book</a>
 </div>
 
-<div class="content">
+<div class="stats">
+<div>
+<h3>1000+</h3>
+<p>Books Available</p>
+</div>
+<div>
+<h3>500+</h3>
+<p>Happy Readers</p>
+</div>
+<div>
+<h3>10+</h3>
+<p>Categories</p>
+</div>
+<div>
+<h3>6 Days</h3>
+<p>Open Every Week</p>
+</div>
+</div>
 
-<h2>Featured Books</h2>
+<div class="section">
+<h2 class="section-title">Featured Books</h2>
+<p class="section-sub">Our most loved books this month</p>
 
-<div class="card">
+<div class="cards">
+
+<div class="book-card">
+<div class="cover cover1">
 <h3>Peer-e-Kamil</h3>
-<p class="author">by Umera Ahmed</p>
-<p>A famous Urdu novel about faith and self discovery.</p>
+<p>Umera Ahmed</p>
+</div>
+<p class="desc">A famous Urdu novel about faith and self discovery.</p>
 <p class="price">Rs 1200</p>
-<a class="button" href="pages/order.html">Order Now</a>
+<a class="order-btn" href="pages/order.html">Order Now</a>
 </div>
 
-<div class="card">
+<div class="book-card">
+<div class="cover cover2">
 <h3>The Alchemist</h3>
-<p class="author">by Paulo Coelho</p>
-<p>A world famous novel about following your dreams.</p>
+<p>Paulo Coelho</p>
+</div>
+<p class="desc">A world famous novel about following your dreams.</p>
 <p class="price">Rs 950</p>
-<a class="button" href="pages/order.html">Order Now</a>
+<a class="order-btn" href="pages/order.html">Order Now</a>
 </div>
 
-<div class="card">
+<div class="book-card">
+<div class="cover cover3">
 <h3>Namal</h3>
-<p class="author">by Nemrah Ahmed</p>
-<p>A best selling Urdu novel full of mystery and suspense.</p>
+<p>Nemrah Ahmed</p>
+</div>
+<p class="desc">A best selling Urdu novel full of mystery and suspense.</p>
 <p class="price">Rs 1600</p>
-<a class="button" href="pages/order.html">Order Now</a>
+<a class="order-btn" href="pages/order.html">Order Now</a>
 </div>
 
-<h2>Why Choose Us</h2>
-<ul>
-<li>Wide collection of Urdu and English books</li>
-<li>Reasonable prices for students</li>
-<li>Home delivery and shop pickup both available</li>
-<li>New books added every month</li>
-</ul>
+</div>
+</div>
 
-<h2>About This Website</h2>
-<p>This website is made as our ICT semester project. It shows the books available at City Book Store, their prices, and an order form so customers can order books easily from home.</p>
+<div class="section">
+<h2 class="section-title">Browse by Category</h2>
+<p class="section-sub">Find the perfect book for your mood</p>
 
-<h2>Group Members</h2>
-<ul>
-<li>Muhammad Saad Raza (Group Leader)</li>
-<li>Ayesha Kanwal</li>
-<li>Maryam Liaquat</li>
-</ul>
+<div class="categories">
+<a class="category cat1" href="pages/novels.html">
+<span class="icon">📖</span>
+<h3>Novels</h3>
+</a>
+<a class="category cat2" href="pages/books.html">
+<span class="icon">🌱</span>
+<h3>Self Help</h3>
+</a>
+<a class="category cat3" href="pages/books.html">
+<span class="icon">💻</span>
+<h3>Computer Science</h3>
+</a>
+<a class="category cat4" href="pages/books.html">
+<span class="icon">🎓</span>
+<h3>Education</h3>
+</a>
+</div>
+</div>
 
-<h2>Contact Us</h2>
-<p>Email: citybookstore@gmail.com</p>
-<p>Shop Timing: Monday to Saturday, 9 AM to 9 PM</p>
+<div class="section">
+<h2 class="section-title">Why Choose Us</h2>
+<p class="section-sub">Reading made easy and affordable</p>
 
+<div class="features">
+<div class="feature">
+<span class="icon">📚</span>
+<h3>Wide Collection</h3>
+<p>Urdu and English books for every reader, from best selling novels to university textbooks.</p>
+</div>
+<div class="feature">
+<span class="icon">💰</span>
+<h3>Student Friendly Prices</h3>
+<p>Reasonable prices made for students, so your favourite book never breaks your pocket.</p>
+</div>
+<div class="feature">
+<span class="icon">🚚</span>
+<h3>Easy Ordering</h3>
+<p>Order from home with our simple form. Home delivery and shop pickup both available.</p>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2 class="section-title">Our Team</h2>
+<p class="section-sub">This website is our ICT semester project</p>
+
+<div class="team">
+<div class="member">
+<div class="avatar">S</div>
+<h3>Muhammad Saad Raza</h3>
+<p>Group Leader</p>
+</div>
+<div class="member">
+<div class="avatar">A</div>
+<h3>Ayesha Kanwal</h3>
+<p>Group Member</p>
+</div>
+<div class="member">
+<div class="avatar">M</div>
+<h3>Maryam Liaquat</h3>
+<p>Group Member</p>
+</div>
+</div>
 </div>
 
 <footer>
+<div class="footer-main">
+<div class="footer-col">
+<h3>City Book Store</h3>
+<p>Your one stop shop for novels, textbooks and self help books at the best prices in town.</p>
+</div>
+<div class="footer-col">
+<h3>Quick Links</h3>
+<a href="index.html">Home</a>
+<a href="pages/books.html">Books</a>
+<a href="pages/novels.html">Novels</a>
+<a href="pages/order.html">Order</a>
+<a href="pages/about.html">About</a>
+</div>
+<div class="footer-col">
+<h3>Contact Us</h3>
+<p>Email: citybookstore@gmail.com</p>
+<p>Shop Timing: Monday to Saturday</p>
+<p>9 AM to 9 PM</p>
+</div>
+</div>
+<div class="footer-bottom">
 <p>City Book Store - ICT Semester Project</p>
+</div>
 </footer>
 
 </body>
