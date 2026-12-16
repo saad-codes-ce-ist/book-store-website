@@ -548,3 +548,13 @@ footer {
         gap: 34px;
     }
 }
+
+
+/* Book icon before book names */
+.book-card .cover h3::before {
+    content: "📖 ";
+}
+
+table td:nth-child(2)::before {
+    content: "📖 ";
+}
