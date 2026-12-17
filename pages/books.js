@@ -3,7 +3,7 @@ function SellBook(btn)
     var row = btn.closest('tr');
     var qtyEl = row.querySelector('.qty');
     var statusEl = row.querySelector('.status');
-    var qty = parselnt(qtyEl.textContent);
+    var qty = parseInt(qtyEl.textContent);
     if(qty>0)
     {
         qty = qty - 1;
