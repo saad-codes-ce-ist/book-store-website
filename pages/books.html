@@ -22,97 +22,355 @@
 </nav>
 
 <div class="content">
-    <h2>Our Novels Collection</h2>
-    <p>Here is the list of our novels with their authors, categories, and prices.</p>
+    <h2>Our Book Collection</h2>
+    <p>Here is the list of our books with their authors, categories, and prices.</p>
 
     <table border="1">
         <tr>
             <th>No.</th>
-            <th>Novel Name</th>
+            <th>Name</th>
             <th>Author</th>
             <th>Category</th>
             <th>Price</th>
+            <th>Quantity</th>
+            <th>Availability</th>
+            <th>Action</th>
         </tr>
 
+        //Urdu Novels...............
         <tr>
             <td>1</td>
             <td>Peer-e-Kamil</td>
             <td>Umera Ahmed</td>
-            <td>Islamic / Spiritual</td>
+            <td>Urdu Novels</td>
             <td>Rs. 2,800</td>
+            <td><span class="qty">5</span></td>
+            <td><span class="status">In Stock</span></td>
+            <td><button onclick="SellBook(this)">Buy Now</button></td>
         </tr>
 
         <tr>
             <td>2</td>
             <td>Aab-e-Hayat</td>
             <td>Umera Ahmed</td>
-            <td>Islamic / Spiritual</td>
+            <td>Urdu Novels</td>
             <td>Rs. 3,200</td>
+            <td><span class="qty">4</span></td>
+            <td><span class="status">In Stock</span></td>
+            <td><button onclick="SellBook(this)">Buy Now</button></td>
         </tr>
 
         <tr>
             <td>3</td>
             <td>Man-o-Salwa</td>
             <td>Umera Ahmed</td>
-            <td>Social / Family Drama</td>
+            <td>Urdu Novels</td>
             <td>Rs. 2,600</td>
+            <td><span class="qty">3</span></td>
+            <td><span class="status">In Stock</span></td>
+            <td><button onclick="SellBook(this)">Buy Now</button></td>
         </tr>
 
         <tr>
             <td>4</td>
             <td>Alif</td>
             <td>Umera Ahmed</td>
-            <td>Spiritual / Self-Help</td>
+            <td>Urdu Novels</td>
             <td>Rs. 3,000</td>
+            <td><span class="qty">2</span></td>
+            <td><span class="status">In Stock</span></td>
+            <td><button onclick="SellBook(this)">Buy Now</button></td>
         </tr>
 
         <tr>
             <td>5</td>
             <td>Namal</td>
             <td>Nimrah Ahmed</td>
-            <td>Suspense / Islamic</td>
+            <td>Urdu Novels</td>
             <td>Rs. 3,800</td>
+            <td><span class="qty">7</span></td>
+            <td><span class="status">In Stock</span></td>
+            <td><button onclick="SellBook(this)">Buy Now</button></td>
         </tr>
 
         <tr>
             <td>6</td>
             <td>Jannat Kay Pattay</td>
             <td>Nimrah Ahmed</td>
-            <td>Islamic / Romance</td>
+            <td>Urdu Novels</td>
             <td>Rs. 3,500</td>
+            <td><span class="qty">0</span></td>
+            <td><span class="status">Out of Stock</span></td>
+            <td><button onclick="SellBook(this)">Buy Now</button></td>
         </tr>
 
         <tr>
             <td>7</td>
             <td>Mushaf</td>
             <td>Nimrah Ahmed</td>
-            <td>Islamic / Spiritual</td>
+            <td>Urdu Novels</td>
             <td>Rs. 3,300</td>
+            <td><span class="qty">6</span></td>
+            <td><span class="status">In Stock</span></td>
+            <td><button onclick="SellBook(this)">Buy Now</button></td>
         </tr>
 
         <tr>
             <td>8</td>
             <td>Sulphite</td>
             <td>Noor Rajpoot</td>
-            <td>Islamic / Romance</td>
+            <td>Urdu Novels</td>
             <td>Rs. 2,700</td>
+            <td><span class="qty">3</span></td>
+            <td><span class="status">In Stock</span></td>
+            <td><button onclick="SellBook(this)">Buy Now</button></td>
         </tr>
 
         <tr>
             <td>9</td>
             <td>Maseel</td>
             <td>Noor Rajpoot</td>
-            <td>Islamic / Social</td>
+            <td>Urdu Novels</td>
             <td>Rs. 2,900</td>
+            <td><span class="qty">2</span></td>
+            <td><span class="status">In Stock</span></td>
+            <td><button onclick="SellBook(this)">Buy Now</button></td>
         </tr>
 
         <tr>
             <td>10</td>
             <td>Ankaboot</td>
             <td>Noor Rajpoot</td>
-            <td>Islamic / Suspense</td>
+            <td>Urdu Novels</td>
             <td>Rs. 3,100</td>
+            <td><span class="qty">5</span></td>
+            <td><span class="status">In Stock</span></td>
+            <td><button onclick="SellBook(this)">Buy Now</button></td>
         </tr>
+
+        //Engineering books..................
+         <tr>
+        <td>11</td>
+         <td>Engineering Mechanics</td>
+        <td>R.C. Hibbeler</td>
+        <td>Mechanical Engineering</td>
+        <td>Rs. 2,500</td>
+        <td><span class="qty">10</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+  
+        <tr>
+        <td>12</td>
+        <td>Thermodynamics: An Engineering Approach</td>
+        <td>Yunus A. Cengel</td>
+        <td>Thermal Engineering</td>
+        <td>Rs. 3,200</td>
+        <td><span class="qty">8</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+ 
+        <tr>
+        <td>13</td>
+        <td>Electric Circuits</td>
+        <td>James W. Nilsson</td>
+        <td>Electrical Engineering</td>
+        <td>Rs. 2,800</td>
+        <td><span class="qty">12</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+  
+        <tr>
+        <td>14</td>
+        <td>Fluid Mechanics</td>
+        <td>Frank M. White</td>
+        <td>Civil Engineering</td>
+        <td>Rs. 3,000</td>
+        <td><span class="qty">6</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+  
+        <tr>
+        <td>15</td>
+        <td>Materials Science and Engineering</td>
+        <td>William D. Callister</td>
+        <td>Materials Engineering</td>
+        <td>Rs. 2,900</td>
+        <td><span class="qty">9</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+ 
+        <tr>
+        <td>16</td>
+        <td>Control Systems Engineering</td>
+        <td>Norman S. Nise</td>
+        <td>Control Systems</td>
+        <td>Rs. 3,500</td>
+        <td><span class="qty">7</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        <tr>
+        <td>17</td>
+        <td>Engineering Mathematics</td>
+        <td>Erwin Kreyszig</td>
+        <td>Mathematics</td>
+        <td>Rs. 2,400</td>
+        <td><span class="qty">15</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+ 
+        <tr>
+        <td>18</td>
+        <td>Robotics and Control</td>
+        <td>John J. Craig</td>
+        <td>Robotics</td>
+        <td>Rs. 3,800</td>
+        <td><span class="qty">4</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+ 
+        <tr>
+        <td>19</td>
+        <td>Digital Logic and Computer Design</td>
+        <td>M. Morris Mano</td>
+        <td>Computer Science</td>
+        <td>Rs. 2,700</td>
+        <td><span class="qty">11</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+ 
+        <tr>
+        <td>20</td>
+        <td>Signals and Systems</td>
+        <td>Alan V. Oppenheim</td>
+        <td>Signal Processing</td>
+        <td>Rs. 3,100</td>
+        <td><span class="qty">8</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        //English Novels
+        <tr>
+        <td>21</td>
+        <td>Harry Potter and the Philosopher's Stone</td>
+        <td>J.K Rowling</td>
+        <td>English Novel</td>
+        <td>Rs. 2300</td>
+        <td><span class="qty">5</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        <tr>
+        <td>22</td>
+        <td>Forty Rules of Love</td>
+        <td>Elif Shafak</td>
+        <td>English Novel</td>
+        <td>Rs. 2100</td>
+        <td><span class="qty">3</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        <tr>
+        <td>23</td>
+        <td>Can we be Strangers Again</td>
+        <td>Shreya Sharma</td>
+        <td>English Novel</td>
+        <td>Rs. 3100</td>
+        <td><span class="qty">6</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        <tr>
+        <td>24</td>
+        <td>It Ends With Us</td>
+        <td>Colleen Hoover</td>
+        <td>English Novel</td>
+        <td>Rs. 2100</td>
+        <td><span class="qty">8</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        <tr>
+        <td>25</td>
+        <td>The Fault in Our Stars</td>
+        <td>John Green</td>
+        <td>English Novel</td>
+        <td>Rs. 2700</td>
+        <td><span class="qty">7</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        <tr>
+        <td>26</td>
+        <td>The Alchemist</td>
+        <td>Paulo Coelho</td>
+        <td>English Novel</td>
+        <td>Rs. 3500</td>
+        <td><span class="qty">5</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        <tr>
+        <td>27</td>
+        <td>A Thousand Splendid Suns</td>
+        <td>Khaled Hosseini</td>
+        <td>English Novel</td>
+        <td>Rs. 3500</td>
+        <td><span class="qty">7</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        <tr>
+        <td>28</td>
+        <td>The Kite Runner</td>
+        <td>Khaled Hosseini</td>
+        <td>Engish Novel</td>
+        <td>Rs. 3100</td>
+        <td><span class="qty">8</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        <tr>
+        <td>29</td>
+        <td>Normal People</td>
+        <td>Sally Rooney</td>
+        <td>English Novel</td>
+        <td>Rs. 2100</td>
+        <td><span class="qty">2</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        <tr>
+        <td>30</td>
+        <td>The Song of Achilles</td>
+        <td>Madeline Miller</td>
+        <td>English Novel</td>
+        <td>Rs. 3,100</td>
+        <td><span class="qty">7</span></td>
+        <td><span class="status">In Stock</span></td>
+        <td><button onclick="BuyBook(this)">Buy Now</button></td>
+        </tr>
+
+        
     </table>
 </div>
 
@@ -143,6 +401,8 @@
     </div>
     <div class="footer-bottom">City Book Store - ICT Semester Project</div>
 </footer>
+
+<script src="books.js"></script>
 
 </body>
 </html>
