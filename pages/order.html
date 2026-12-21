@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>City Book Store - Order</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+<h1>City Book Store</h1>
+<p>Books for every reader</p>
+</header>
+
+<nav>
+<a href="../index.html">Home</a>
+<a href="books.html">Books</a>
+<a href="order.html">Order</a>
+<a href="about.html">About</a>
+</nav>
+
+<div class="content">
+<h2>Order a Book</h2>
+<p>Welcome to our order page. Fill this form to order any book
+from City Book Store. We will contact you on your email to
+confirm your order.</p>
+
+<form id="orderForm">
+<label>Your Name:</label>
+<input type="text" id="name" required>
+
+<label>Your Email:</label>
+<input type="email" id="email" required>
+
+<label>Select Book:</label>
+<select id="book">
+<option>Peer-e-Kamil</option>
+<option>Jannat Kay Pattay</option>
+<option>The Alchemist</option>
+<option>Atomic Habits</option>
+<option>Rich Dad Poor Dad</option>
+<option>Namal</option>
+</select>
+
+<label>Quantity:</label>
+<input type="number" id="quantity" value="1">
+
+<label>Delivery Option:</label><br>
+<input type="radio" name="delivery" value="home"> Home Delivery<br>
+<input type="radio" name="delivery" value="pickup"> Shop Pickup<br><br>
+
+<input type="submit" value="Place Order">
+</form>
+
+<p id="message"></p>
+</div>
+
+<footer>
+<p>City Book Store - ICT Semester Project</p>
+</footer>
+
+</body>
+</html>
