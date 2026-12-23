@@ -602,6 +602,8 @@ nav a:hover {
 }
 
 .book-card, .feature, .member, .category {
+    color: #3d2110;
+    font-weight: 600;
     flex: 1;
     min-width: 200px;
     background-color: #faf6f0;
