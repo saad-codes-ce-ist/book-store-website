@@ -40,3 +40,15 @@ form.addEventListener("submit", function (event) {
         quantity + " x " + book + " has been placed.";
     form.reset();
 });
+// Select the book that was clicked on the Books page
+var params = new URLSearchParams(window.location.search);
+var selectedBook = params.get('book');
+if (selectedBook) {
+    var bookSelect = document.getElementById('book');
+    for (var i = 0; i < bookSelect.options.length; i++) {
+        if (bookSelect.options[i].value == selectedBook || bookSelect.options[i].text == selectedBook) {
+            bookSelect.selectedIndex = i;
+        }
+    }
+}
+
