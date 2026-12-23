@@ -18,3 +18,4 @@ function SellBook(btn)
         window.location.href = 'order.html?book=' + encodeURIComponent(bookName);
     }
 }
+
