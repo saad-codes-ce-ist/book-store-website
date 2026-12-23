@@ -558,3 +558,190 @@ footer {
 table td:nth-child(2)::before {
     content: "📖 ";
 }
+
+
+/* Final design fixes */
+header {
+    background-color: #3d2110;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+nav {
+    background-color: #8b5e3c;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.content, .section {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    line-height: 1.7;
+}
+
+.cards, .features, .team, .categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.book-card, .feature, .member, .category {
+    flex: 1;
+    min-width: 200px;
+    background-color: #faf6f0;
+    border: 1px solid #e3d5c3;
+    border-radius: 8px;
+    padding: 18px;
+    text-align: center;
+}
+
+.cover {
+    color: #ffffff;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+    padding: 35px 10px;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+.cover-1 { background-color: #6b3a1f; }
+.cover-2 { background-color: #8b5e3c; }
+.cover-3 { background-color: #4a2c17; }
+
+.price {
+    color: #8b5e3c;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background-color: #ffffff;
+}
+
+th {
+    background-color: #3d2110;
+    color: #ffffff;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    border: 1px solid #e3d5c3;
+    padding: 10px 12px;
+}
+
+tr:nth-child(even) {
+    background-color: #faf6f0;
+}
+
+tr:hover {
+    background-color: #f3e8d8;
+}
+
+form label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+form input[type="text"], form input[type="email"], form input[type="number"], form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbb79f;
+    border-radius: 5px;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+button, input[type="submit"] {
+    background-color: #8b5e3c;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-top: 16px;
+    cursor: pointer;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-weight: 600;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: #3d2110;
+}
+
+td button {
+    margin-top: 0;
+    padding: 6px 14px;
+}
+
+#message {
+    margin-top: 14px;
+    font-weight: 600;
+}
+
+footer {
+    background-color: #3d2110;
+    color: #ffffff;
+    margin-top: 35px;
+}
+
+.footer-main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 25px;
+    line-height: 1.7;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 14px;
+    border-top: 1px solid #8b5e3c;
+}
+
+@media (max-width: 700px) {
+    nav a {
+        display: inline-block;
+        margin: 6px 10px;
+    }
+
+    .content, .section {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    .book-card, .feature, .member, .category, .footer-col {
+        min-width: 100%;
+    }
+}
